@@ -5,7 +5,7 @@ let password1El = document.getElementById("password-1el")
 let password2El = document.getElementById("password-2el")
 let lengthSlider = document.getElementById("passwordLength")
 let lengthDisplay = document.getElementById("length-display")
-let passwordLength = 4
+let passwordLength = 12
 
 
 lengthSlider.addEventListener("input", function(){

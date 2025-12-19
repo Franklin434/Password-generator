@@ -46,6 +46,7 @@ span{
     @media (width < 55px) {
         font-size: 15px;
     }
+    cursor: pointer;
 }
 .line{
     background-color: #2F3E53;
@@ -60,8 +61,8 @@ span{
 }
 .border{
     background-color: #2F3E53;
-    padding: 3px 10px;
-    width: 211px;
+    padding: 7px 10px;
+    width: 200px;
     color: #10B981;
     font-size: 10px;
     text-align: center;
