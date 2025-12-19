@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Password generator</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Generate a <br><span>random password</span></h1> 
+        <p>Never use an insecure password again.</p>
+        <button id="generate-btn" onclick="givePassword()">Generate passwords</button>
+        <div class="line"></div>
+        <div class="passwords">
+            <div class="border"><p id="password-1el"></p></div>
+            <div class="border"><p id="password-2el"></p></div>
+        </div>
+        <input type="range" id="passwordLength" min="4" max="20" value="4"><br>
+        <span id="length-display">Password length: 4</span>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
